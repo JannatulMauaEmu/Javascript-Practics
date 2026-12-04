@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 40%;
+    margin: 10% auto;
+}
+
+.card{
+    background-color: rgb(110, 110, 209);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-area{
+    display: flex;
+    gap: 10px;
+}
+
+input{
+    flex: 1;
+    padding: 12px;
+}
+
+#button{
+    padding: 12px 20px;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+}
