@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>DOM Selection &amp; Summary Practice</title>
+    </head>
+    <body>
+        <header>
+            <h1 id="main-title">Original Title</h1>
+        </header>
+        <main>
+            <p>First paragraph inside body.</p>
+            <ul>
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+            </ul>
+        </main>
+    </body>
+    <script>
+        const listItemElements = document.querySelectorAll('li');
+        console.dir(listItemElements[0]);
+        for (const listItemEl of listItemElements) {
+            console.dir(listItemEl);
+        }
+
+        const liveListItems = document.getElementsByTagName('li');
+        for (const item of liveListItems){
+            console.dir(item);
+        }
+
+        const mainTitle = document.getElementById('main-title');
+        if(mainTitle){
+            mainTitle.textContent = 'New Title';
+            mainTitle.style.color = 'white';
+            mainTitle.style.backgroundColor = 'black';
+        }
+
+        const lastListItem = document.querySelector('li:last-of-type');
+        if(lastListItem){
+            lastListItem.textContent = `${lastListItem.textContent} (Changes)`;
+        }
+
+        const firstParagraphInBody = document.body.querySelector('p');
+        const paragraphInBody = document.body.getElementsByTagName('p');
+
+        console.dir(firstParagraphInBody);
+        console.dir(paragraphInBody);
+    </script>
+</html>

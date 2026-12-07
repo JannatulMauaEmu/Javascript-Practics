@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,  initial-scale1">
+        <title>Dive into the DOM</title>
+
+    </head>
+    <body>
+        <header>
+            <h1 id="main">Dive into The DOM</h1>
+        </header>
+        <ul>
+        <li class="list-item">Item 1</li>
+        <li class="list-item">Item 1</li>
+        </ul>
+    </body>
+
+    <script>
+        const h1 = document.getElementById('main');
+        h1.textContent = 'New Title';
+        h1.style.color ='blue';
+        h1.style.backgroundColor = 'black';
+        h1.style.border = '2px solid red';
+        h1.style.width= '20%';
+
+        const li = document.querySelector('li:last-of-type');
+        li.textContent = li.textContent + '(changed)';
+
+        const body = document.body;
+
+        const listItemElements = document.getElementsByTagName('li');
+
+        for (const listItemEl of listItemElements){
+            console.dir(listItemEl);
+        }
+    </script>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,  initial-scale=1">
+        <title>Change Css Style</title>
+        <style>
+            .myinfo{
+                font-weight: bold;
+                font-family: 'Times New Roman', Times, serif;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>Js DOM</h3>
+         <p class="myinfo">I am a student of CSE.Now doing internship.</p>
+        <p class="myinfo">I want to be a software engineer.</p>
+
+
+        <p id="para1">This is the beginning</p>
+        <p id="para2">This is the beginning</p>
+        <script>
+            <!--single selection-->
+            /*document.getElementById("para1").style.fontWeight = "Bold";
+            document.getElementById("para2").style.color = "Blue";
+            document.getElementById("para1").style.fontFamily = "Time New Romans"; */
+
+            <!--Multiple selection-->
+            
+             document.getElementById("para1").style.color = "blue";
+             document.getElementById("para2").style.color = "blue";
+
+        </script>
+    </body>
+</html>

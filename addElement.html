@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Styling DOM Elements</title>
+        <style>
+            .red-bg {
+                background-color: red;
+                color: white;
+            }
+
+            .visible {
+                display: block;
+            }
+
+            .invisible {
+                display: none;
+            }
+        </style>
+    </head>
+    <body>
+        <section class="red-bg visible">
+            <ul>
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+            </ul>
+        </section>
+        <div></div>
+        <button id="toggle-btn">Toggle Visibility</button>
+
+        <script>
+            const section = document.querySelector('section');
+            const list = document.querySelector('ul');
+            const div = document.querySelector('div');
+            const toggleBtn = document.querySelector('#toggle-btn');
+
+            // Insert heading without wiping out existing children like <ul>
+            section.insertAdjacentHTML('afterbegin', '<h2>A new title!</h2>');
+
+            // Append Item 4
+            list.insertAdjacentHTML('beforeend', '<li>Item 4</li>');
+
+            // Add message inside <div>
+            div.insertAdjacentHTML('beforeend', '<p>Something went wrong!</p>');
+
+            // Toggle visibility on button click
+            toggleBtn.addEventListener('click', () => {
+                section.classList.toggle('invisible');
+                section.classList.toggle('visible');
+            });
+        </script>
+    </body>
+</html>

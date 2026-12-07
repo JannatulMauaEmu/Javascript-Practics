@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Styling DOM Elements</title>
+        <style>
+            .red-bg{
+                background-color: red;
+                color: white;
+            }
+
+            .visible{
+                display: block;
+            }
+
+            .invisible{
+                display: none;
+            }
+        </style>
+    </head>
+    <body>
+        <section class="red-bg visible">
+            <ul>
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+            </ul>
+        </section>
+        <button>Toggle Visibility</button>
+    </body>
+    <script>
+      const section = document.querySelector('section');
+      const button = document.querySelector('button');
+
+      section.className = 'red-bg';
+      button.addEventListener('click', () => {
+        section.classList.toggle('invisible');
+      });
+    </script>
+</html>
