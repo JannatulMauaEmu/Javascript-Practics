@@ -1,21 +1,18 @@
-const nameFragments = ['Max', 'Schwarz'];
-const copiedNameFragments = [...nameFragments];
-nameFragments.push('Mr');
+const person = {
+    name: 'Max',
+    hobbies: ['Sports', 'Cooking']
+};
 
-console.log(nameFragments);     
-console.log(copiedNameFragments); 
+const person2 = { ...person };
+person.age = 30;
+person.hobbies.push('Coding');
 
-const prices = [10.99, 5.99, 3.99, 6.59];
-console.log(Math.min(...prices)); 
+console.log(person, person2);
 
-const persons = [
-  { name: 'Max', age: 30 },
-  { name: 'Manuel', age: 31 },
-];
+const person3 = {
+    ...person,
+    age: 29,
+    hobbies: [...person.hobbies]
+};
 
-const copiedPersons = [...persons];
-
-const deepCopiedPersons = persons.map(person => ({
-  name: person.name,
-  age: person.age,
-}));
+console.log(person3);
